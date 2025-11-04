@@ -1,0 +1,22 @@
+{
+  "name": "ratellaunch.io",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nhitran2222/Ratellaunch.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nhitran2222/Ratellaunch.io/issues"
+  },
+  "homepage": "https://github.com/nhitran2222/Ratellaunch.io#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0"
+  }
+}
